@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-11-30",
+      "summary": "# Episode Summary\n\nMarkets closed out a brutal November with the S&P 500 posting its worst monthly performance since March, driven by a deepening unwind of the AI trade that has left over 20% of index stocks down more than 50% from their peaks. Beyond market turbulence, the episode explores several policy developments reshaping the business landscape: an SEC directive to rebrand \"AI\" as \"Super Intelligence\" in corporate filings, Nvidia's new compliance infrastructure for chip exports, and a critical House vote on permitting reform that could accelerate energy and infrastructure projects. Global headlines range from Gaza ceasefire progress and a worsening Congo humanitarian crisis to a College Board data breach exposing student financial information",
+      "keyTopics": []
+    },
+    {
       "date": "2026-11-29",
       "summary": "# Episode Summary\n\nThis episode explores three major stories shaping markets and politics this week: the continued fallout from DeepSeek's AI breakthrough, which triggered a brutal sell-off in chip stocks despite long-term growth potential, and surprisingly strong Black Friday consumer spending suggesting Americans are strategically timing purchases around sales. The conversation also digs into the Republican Party's internal identity crisis following their midterm losses, the resulting legislative uncertainty with Democrats set to control the House, and a local Dallas angle on how the state's political realignment is affecting suburban voters and creating fresh opportunities for tech-driven policy solutions in healthcare.",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-11-17",
       "summary": "# Episode Summary\n\nThis episode covers four major stories reshaping markets and policy: Nvidia CEO Jensen Huang's public signal that he'd return to the company after his resignation, raising questions about leadership and national security amid a 16% stock drop; Apple's latest infrastructure outage, part of a troubling pattern of system failures across major platforms that reveals dangerous concentration risk; Ukraine's successful strike on the Kerch Bridge, a strategic blow that complicates ongoing peace negotiations and could trigger Russian escalation; and the U.S. officially losing its measles elimination status—a historic public health setback that could take years to reverse. The episode also flags Fed Governor Lisa Cook's refusal to attend a White House hearing, sign",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-11-16",
-      "summary": "# Episode Summary\n\nThis episode unpacks the contradictions shaping markets and policy this week: President Trump is floating a reinstatement for Nvidia's ousted CEO Jensen Huang while simultaneously tightening AI chip export controls ahead of a China trip, sending mixed signals about how seriously the administration takes tech security. Beyond the chip wars, the show flags a troubling pattern of infrastructure fragility—from banking outages to recent cloud and aviation disruptions—that reveals real vulnerabilities in systems underpinning daily life, even as Fed Chairman Warsh candidly admits uncertainty about how AI-driven productivity will reshape the economy. The episode closes with a reminder that informed investors shouldn't confuse staying informed with reactive decision-making,",
       "keyTopics": []
     }
   ]
