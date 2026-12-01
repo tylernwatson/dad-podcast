@@ -16,6 +16,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Dad&apos;s Daily Digest — 2026-11-30</title>
+      <description># Episode Summary
+
+Markets closed out a brutal November with the S&amp;P 500 posting its worst monthly performance since March, driven by a deepening unwind of the AI trade that has left over 20% of index stocks down more than 50% from their peaks. Beyond market turbulence, the episode explores several policy developments reshaping the business landscape: an SEC directive to rebrand &quot;AI&quot; as &quot;Super Intelligence&quot; in corporate filings, Nvidia&apos;s new compliance infrastructure for chip exports, and a critical House vote on permitting reform that could accelerate energy and infrastructure projects. Global headlines range from Gaza ceasefire progress and a worsening Congo humanitarian crisis to a College Board data breach exposing student financial information</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://tylernwatson.github.io/dad-podcast/episodes/Dads-Digest-2026-11-30.mp3" length="4208640" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://tylernwatson.github.io/dad-podcast/episodes/Dads-Digest-2026-11-30.mp3</guid>
+      <itunes:duration>263</itunes:duration>
+    </item>
+    <item>
       <title>Dad&apos;s Daily Digest — 2026-11-29</title>
       <description># Episode Summary
 
