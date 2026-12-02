@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-02",
+      "summary": "# Episode Summary\n\nThis Wednesday morning podcast covers three major stories: the death of Warren Buffett at 96, marking the end of a legendary investing career and raising questions about Berkshire Hathaway's succession; an escalating congressional investigation into Nvidia's chip exports to China, now involving family connections and Commerce Secretary testimony; and a humanitarian catastrophe unfolding in the Democratic Republic of Congo as rebel forces enter Goma, displacing over one million people. Additional developments include NATO's first coordinated response to suspected Russian cable sabotage in the Baltic Sea, progress on Gaza hostage releases, and Wall Street banks preparing to sell off debt from the Twitter/X acquisition at a discount.",
+      "keyTopics": []
+    },
+    {
       "date": "2026-11-30",
       "summary": "# Episode Summary\n\nMarkets closed out a brutal November with the S&P 500 posting its worst monthly performance since March, driven by a deepening unwind of the AI trade that has left over 20% of index stocks down more than 50% from their peaks. Beyond market turbulence, the episode explores several policy developments reshaping the business landscape: an SEC directive to rebrand \"AI\" as \"Super Intelligence\" in corporate filings, Nvidia's new compliance infrastructure for chip exports, and a critical House vote on permitting reform that could accelerate energy and infrastructure projects. Global headlines range from Gaza ceasefire progress and a worsening Congo humanitarian crisis to a College Board data breach exposing student financial information",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-11-18",
       "summary": "# Episode Summary\n\nThe Federal Reserve's latest meeting minutes signal continued rate hikes ahead despite skipping October's hike—a tactical pause, not a pivot—keeping the \"higher-for-longer\" environment intact. Nvidia's interim CEO addresses employee concerns about operational continuity following Jensen Huang's departure, with the real test coming through customer and government confidence. Meanwhile, a growing student pushback against AI integration in schools—from major districts dropping Google Search over forced Gemini bundling to college campus anti-AI movements—represents the first significant consumer friction signal against AI adoption and could reshape product development and policy conversations.",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-11-17",
-      "summary": "# Episode Summary\n\nThis episode covers four major stories reshaping markets and policy: Nvidia CEO Jensen Huang's public signal that he'd return to the company after his resignation, raising questions about leadership and national security amid a 16% stock drop; Apple's latest infrastructure outage, part of a troubling pattern of system failures across major platforms that reveals dangerous concentration risk; Ukraine's successful strike on the Kerch Bridge, a strategic blow that complicates ongoing peace negotiations and could trigger Russian escalation; and the U.S. officially losing its measles elimination status—a historic public health setback that could take years to reverse. The episode also flags Fed Governor Lisa Cook's refusal to attend a White House hearing, sign",
       "keyTopics": []
     }
   ]
