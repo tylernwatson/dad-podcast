@@ -16,6 +16,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Dad&apos;s Daily Digest — 2026-12-04</title>
+      <description># This Week&apos;s Big Stories: Nvidia&apos;s Leadership Crisis, Trump&apos;s Chip Strategy, and Market Turbulence
+
+Jensen Huang faces intense congressional scrutiny over allegations he was either unaware of or complicit in security breaches involving chip exports to China and alleged ties to Chinese intelligence—a testimony that&apos;s evolved from a compliance issue into a full-blown political scandal. Meanwhile, President Trump is visiting TSMC&apos;s Arizona facility to highlight domestic semiconductor manufacturing, even as the broader AI infrastructure trade continues to unwind amid market concerns about the sector&apos;s sustainability and Nvidia&apos;s pricing power. Tech stocks are tumbling on both company-specific worries and softer-than-expected labor market data, leaving investors questioning whether this</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://tylernwatson.github.io/dad-podcast/episodes/Dads-Digest-2026-12-04.mp3" length="3897600" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://tylernwatson.github.io/dad-podcast/episodes/Dads-Digest-2026-12-04.mp3</guid>
+      <itunes:duration>244</itunes:duration>
+    </item>
+    <item>
       <title>Dad&apos;s Daily Digest — 2026-12-03</title>
       <description># Episode Summary
 
