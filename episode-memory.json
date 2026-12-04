@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-04",
+      "summary": "# This Week's Big Stories: Nvidia's Leadership Crisis, Trump's Chip Strategy, and Market Turbulence\n\nJensen Huang faces intense congressional scrutiny over allegations he was either unaware of or complicit in security breaches involving chip exports to China and alleged ties to Chinese intelligence—a testimony that's evolved from a compliance issue into a full-blown political scandal. Meanwhile, President Trump is visiting TSMC's Arizona facility to highlight domestic semiconductor manufacturing, even as the broader AI infrastructure trade continues to unwind amid market concerns about the sector's sustainability and Nvidia's pricing power. Tech stocks are tumbling on both company-specific worries and softer-than-expected labor market data, leaving investors questioning whether this",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-03",
       "summary": "# Episode Summary\n\nThis episode covers three major stories reshaping tech policy and markets: Nvidia CEO Jensen Huang's second day of congressional testimony over alleged chip export violations and contradictions with his general counsel, which sits at the center of escalating U.S.-China AI tensions; an urgent joint cybersecurity warning from the NSA and major tech companies about AI eventually cracking current encryption standards, sending shockwaves through crypto markets; and the EU ordering Meta to better combat AI-generated financial scams on Instagram and Facebook. The episode also touches on humanitarian crises in the Congo and Gaza, plus progress on Wall Street's efforts to offload Twitter/X acquisition debt.",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-11-20",
       "summary": "# Episode Summary\n\nMarkets are heading for their worst week in over a year as investor anxiety about AI's real-world profitability spreads across the tech sector, even after positive news like Anthropic's successful IPO. Nvidia faces mounting pressure from multiple fronts: a deepening espionage scandal involving a network of Chinese defense contractors seeking advanced chips, damaging reporting on CEO Jensen Huang's toxic management practices, and scrutiny over national security implications of the company's international relationships. Meanwhile, the Trump administration is threatening to restrict U.S. tech companies from building data centers abroad, creating tension between its ambitions to dominate AI globally and its suspicion of American firms operating internationally.",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-11-19",
-      "summary": "# Thursday Morning Brief\n\nThis episode breaks down three major stories reshaping markets and geopolitics: Anthropic's blockbuster IPO that mints billionaire founders and raises questions about whether public markets are the right home for AI safety-critical technology, a high-stakes diplomatic summit in Shenzhen where Trump meets with Xi and Putin—signaling shifting global power dynamics amid tension with U.S. chip export controls, and strong holiday retail sales from Walmart and Target that reveal consumers are spending strategically on value rather than broadly. The underlying thread connects all three: critical infrastructure—whether technological, diplomatic, or economic—is increasingly fragile and contested in ways markets may be underpricing.",
       "keyTopics": []
     }
   ]
