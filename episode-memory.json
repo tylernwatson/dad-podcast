@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-05",
+      "summary": "# This Week in Markets & Policy\n\nThis episode dives into three major stories reshaping the investment and political landscape: Jensen Huang's contentious congressional testimony on Nvidia's chip exports and alleged Chinese intelligence contacts, which is triggering bipartisan consensus on tighter AI export controls and raising questions about his leadership; the broader geopolitical stakes of the U.S.-China AI race, where the rest of the world is essentially being forced to choose between American and Chinese tech ecosystems; and a thoughtful retrospective on Warren Buffett's legacy, exploring how his patient, fundamentals-driven investing approach generated returns that dwarf the S&P 500 over 60 years—offering a stark contrast to this",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-04",
       "summary": "# This Week's Big Stories: Nvidia's Leadership Crisis, Trump's Chip Strategy, and Market Turbulence\n\nJensen Huang faces intense congressional scrutiny over allegations he was either unaware of or complicit in security breaches involving chip exports to China and alleged ties to Chinese intelligence—a testimony that's evolved from a compliance issue into a full-blown political scandal. Meanwhile, President Trump is visiting TSMC's Arizona facility to highlight domestic semiconductor manufacturing, even as the broader AI infrastructure trade continues to unwind amid market concerns about the sector's sustainability and Nvidia's pricing power. Tech stocks are tumbling on both company-specific worries and softer-than-expected labor market data, leaving investors questioning whether this",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-11-21",
       "summary": "# Episode Summary\n\nThis week's market earthquake was triggered by DeepSeek, a Chinese AI startup that released an efficient large language model, sending Nvidia and chip stocks into a tailspin as investors questioned whether massive AI infrastructure spending was necessary. The episode also explores how CEO scandals and corporate leadership drama affect stock valuations—arguing that investors should distinguish between companies dependent on a visionary founder versus those with durable fundamentals and diversified leadership. The show rounds out with critical infrastructure concerns from NATO's response to suspected Baltic Sea cable sabotage, highlighting how digital and physical systems worldwide have become vulnerable flashpoints in geopolitical competition.",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-11-20",
-      "summary": "# Episode Summary\n\nMarkets are heading for their worst week in over a year as investor anxiety about AI's real-world profitability spreads across the tech sector, even after positive news like Anthropic's successful IPO. Nvidia faces mounting pressure from multiple fronts: a deepening espionage scandal involving a network of Chinese defense contractors seeking advanced chips, damaging reporting on CEO Jensen Huang's toxic management practices, and scrutiny over national security implications of the company's international relationships. Meanwhile, the Trump administration is threatening to restrict U.S. tech companies from building data centers abroad, creating tension between its ambitions to dominate AI globally and its suspicion of American firms operating internationally.",
       "keyTopics": []
     }
   ]
