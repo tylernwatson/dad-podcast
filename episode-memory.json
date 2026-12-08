@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-08",
+      "summary": "# Dad's Daily Digest — Tuesday, December 8th\n\nThis episode covers three major stories reshaping markets and politics: the Nvidia-China chip diversion scandal has escalated into criminal charges, revealing what intelligence suggests was an organized operation rather than individual misconduct—now creating a fault line in Republican 2028 politics between national security hawks and free-market advocates. Market turmoil from the DeepSeek AI efficiency breakthrough sent Nvidia down 16% and AI stocks reeling, though analysts argue the panic may be overblown and could ultimately drive more compute demand. Finally, the Labor Department finalized a rule allowing 401k plans to offer alternative investments like private credit and cryptocurrency, a significant structural shift",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-07",
       "summary": "# Episode Summary\n\n**DeepSeek's efficient AI model has sent shockwaves through markets, triggering a sharp selloff in Nvidia and AI infrastructure stocks amid questions about whether expensive computing power is still necessary for cutting-edge AI development.** Meanwhile, Nvidia CEO Jensen Huang faces mounting political pressure in Washington, with Vice President JD Vance defending him on export controls while the New York Times reports on his tax strategies—just as Senator Elizabeth Warren prepares to take the helm of the Senate Banking Committee. The Dividend Cafe's analysis reveals the selloff is concentrated in mega-cap tech rather than a broad market decline, though growing concerns about AI revenue growth and elevated valuations are driving real anxiety beneath",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-11-24",
       "summary": "# Episode Summary\n\nThis episode examines the ongoing fallout from Jensen Huang's controversial reinstatement as Nvidia CEO, including his public apology and the broader implications of White House intervention in corporate governance—a precedent that has alarmed the business community. Markets remain volatile as tech stocks pull back from Monday's rally, with investors repricing governance, political, and leadership risks simultaneously. The episode also covers key stories including American Airlines' financial struggles, proposed ESG restrictions in 401k plans, and NATO's coordinated response to suspected sabotage of critical Baltic Sea undersea cables.",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-11-23",
-      "summary": "# Episode Summary\n\nThis episode explores how political power and corporate governance intersected when President Trump personally orchestrated Jensen Huang's return as Nvidia CEO—a move that bypassed the company's board and raised alarm among governance experts, even as the stock market celebrated. The show also covers Ukraine's expanding military reach with Mediterranean drone strikes, the staggering human toll of the Russia war, Elon Musk's conflicting interests as SpaceX rents AI computing power to his competitors, and how tariff threats are already driving commodity volatility in coffee markets.",
       "keyTopics": []
     }
   ]
