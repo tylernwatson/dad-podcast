@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-10",
+      "summary": "# Today's Episode Summary\n\nA major political shift in Israel reshapes the Middle East landscape as Gadi Eisenkot ousts Benjamin Netanyahu to lead a new coalition government, potentially opening diplomatic opportunities with the U.S. and regional partners. Meanwhile, markets tumble nearly 3% as inflation fears and signs of AI slowdown converge, with Nvidia bearing the brunt as its stock erases all gains since CEO Jensen Huang's return. On the fiscal front, a government shutdown threat appears to be fading after Senate leaders scheduled a Friday vote on a spending bill extending funding through March, though significant legislation on defense and farm policy remains unresolved.",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-09",
       "summary": "# Episode Summary\n\nThis episode covers four major stories reshaping markets and policy: the Federal Reserve's rate hike, which pressures bonds and growth stocks amid a volatile market backdrop; Congress's passage of a bill banning Chinese-made cars, reflecting accelerating U.S.-China economic decoupling across tech, chips, and AI; an unexplained visit by FBI Director Kash Patel to Russia, raising questions about diplomatic intentions; and significant market volatility in tech stocks, particularly following slower-than-expected growth at OpenAI and the emergence of more efficient AI models like DeepSeek. The episode also examines how concentrated losses in mega-cap tech names mask relative stability in broader market indices.",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-11-26",
       "summary": "# Episode Summary\n\nThis Thanksgiving episode covers three major stories reshaping markets and policy: Chinese AI startup DeepSeek's release of a highly efficient language model triggered a sharp selloff in Nvidia and chip stocks, forcing investors to reconsider the trillion-dollar AI infrastructure spending thesis, while opinions diverge on whether this is an overcorrection or genuine reassessment. In Europe, Christine Lagarde's early exit from the European Central Bank creates leadership uncertainty at a critical moment for the continent's sluggish economy and monetary policy direction. On the domestic front, Democrats face the perennial fiscal challenge of paying for their ambitious agenda, while the Trump administration's proposed cuts to food assistance programs highlight real-economy consequences ahead of",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-11-25",
-      "summary": "# Episode Summary\n\nMarkets face a triple squeeze heading into Thanksgiving: AI uncertainty (triggered by disappointing Anthropic IPO performance and lingering DeepSeek concerns), fresh tariff escalations, and persistent inflation that keeps the Fed on a hiking path. Meanwhile, the incoming Democratic Congress is poised to increase corporate oversight, and the broader economy reveals a disconnect between solid headline numbers and widespread consumer pessimism about prices. The episode closes with a refreshing reminder to pause and practice gratitude amid the market turbulence.",
       "keyTopics": []
     }
   ]
