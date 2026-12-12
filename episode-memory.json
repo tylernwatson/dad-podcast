@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-11",
+      "summary": "# Episode Summary\n\nThis episode covers four major stories shaping the week: the Senate passes a government funding bill through March, averting a shutdown while leaving Democrats frustrated over Iran war funding and embedding a controversial provision that expands White House control over copyright policy—a critical battleground for AI regulation. Meanwhile, a coordinated cyberattack powered by AI-enabled tools has hit at least 25 state unemployment systems, raising national security concerns. On a lighter note, Netflix makes a blockbuster $3.5 billion bet on live sports by securing broadcasting rights to the 2030 and 2034 FIFA World Cups. Finally, a deep analysis reveals the real story behind Nvidia's 48% stock collapse",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-10",
       "summary": "# Today's Episode Summary\n\nA major political shift in Israel reshapes the Middle East landscape as Gadi Eisenkot ousts Benjamin Netanyahu to lead a new coalition government, potentially opening diplomatic opportunities with the U.S. and regional partners. Meanwhile, markets tumble nearly 3% as inflation fears and signs of AI slowdown converge, with Nvidia bearing the brunt as its stock erases all gains since CEO Jensen Huang's return. On the fiscal front, a government shutdown threat appears to be fading after Senate leaders scheduled a Friday vote on a spending bill extending funding through March, though significant legislation on defense and farm policy remains unresolved.",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-11-27",
       "summary": "# Black Friday Markets and Political Crosswinds\n\nAs markets struggle to find their footing after a volatile week, the AI sector faces fresh headwinds from DeepSeek's cost-efficient breakthrough, triggering a major selloff in chip stocks that could reshape investor expectations around data center spending. Meanwhile, federal contractors are caught in a political standoff between Democratic congressional subpoenas and Trump administration threats of retaliation, creating unprecedented legal uncertainty. Against this backdrop, consumers are showing signs of financial strain despite solid spending numbers, while the clean energy transition continues its market-driven momentum independent of stalled climate diplomacy.",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-11-26",
-      "summary": "# Episode Summary\n\nThis Thanksgiving episode covers three major stories reshaping markets and policy: Chinese AI startup DeepSeek's release of a highly efficient language model triggered a sharp selloff in Nvidia and chip stocks, forcing investors to reconsider the trillion-dollar AI infrastructure spending thesis, while opinions diverge on whether this is an overcorrection or genuine reassessment. In Europe, Christine Lagarde's early exit from the European Central Bank creates leadership uncertainty at a critical moment for the continent's sluggish economy and monetary policy direction. On the domestic front, Democrats face the perennial fiscal challenge of paying for their ambitious agenda, while the Trump administration's proposed cuts to food assistance programs highlight real-economy consequences ahead of",
       "keyTopics": []
     }
   ]
