@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-18",
+      "summary": "# Friday's Top Stories\n\nThis episode breaks down four major stories shaping the financial and political landscape: the Federal Reserve's decision to ease capital requirements for big banks—a move signaling Trump administration influence that could increase systemic risk; a damning New York Times investigation into medical billing arbitration firms that are systematically approving inflated healthcare costs (sometimes at 10-20x the actual service value), driving invisible inflation across American households; Commerce Secretary Lutnick's contentious Senate testimony that exposed internal administration rifts while potentially widening scrutiny into illegal chip exports to China; and billionaire investor Carl Icahn's stunning financial collapse—a cautionary tale about over-leveraging personal fortunes and betting against market",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-17",
       "summary": "# Episode Summary\n\nThis episode breaks down four major stories reshaping U.S. policy and markets: Commerce Secretary Lutnick testified before Congress about criminal indictments coming in the Nvidia chip export scandal while publicly blaming Treasury Secretary Bessent, signaling dysfunction in the administration's China strategy; Congress passed a historic 16-year ban on Chinese-made cars headed to Trump's desk as part of broader economic decoupling; the Census Bureau reported net immigration to the U.S. is now in decline for the first time since the Great Depression, with major downstream effects on labor supply and inflation; and the European Central Bank raised rates again while the U.K. considers radical constitutional reforms and biotech firms announced promising",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-12-04",
       "summary": "# This Week's Big Stories: Nvidia's Leadership Crisis, Trump's Chip Strategy, and Market Turbulence\n\nJensen Huang faces intense congressional scrutiny over allegations he was either unaware of or complicit in security breaches involving chip exports to China and alleged ties to Chinese intelligence—a testimony that's evolved from a compliance issue into a full-blown political scandal. Meanwhile, President Trump is visiting TSMC's Arizona facility to highlight domestic semiconductor manufacturing, even as the broader AI infrastructure trade continues to unwind amid market concerns about the sector's sustainability and Nvidia's pricing power. Tech stocks are tumbling on both company-specific worries and softer-than-expected labor market data, leaving investors questioning whether this",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-12-03",
-      "summary": "# Episode Summary\n\nThis episode covers three major stories reshaping tech policy and markets: Nvidia CEO Jensen Huang's second day of congressional testimony over alleged chip export violations and contradictions with his general counsel, which sits at the center of escalating U.S.-China AI tensions; an urgent joint cybersecurity warning from the NSA and major tech companies about AI eventually cracking current encryption standards, sending shockwaves through crypto markets; and the EU ordering Meta to better combat AI-generated financial scams on Instagram and Facebook. The episode also touches on humanitarian crises in the Congo and Gaza, plus progress on Wall Street's efforts to offload Twitter/X acquisition debt.",
       "keyTopics": []
     }
   ]
