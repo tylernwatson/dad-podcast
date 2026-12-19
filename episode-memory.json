@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-19",
+      "summary": "# Episode Summary\n\nThis episode breaks down three market-moving stories: the DeepSeek AI selloff that sent Nvidia and chip stocks into freefall, raising questions about whether cheaper AI development will expand or contract compute demand; behind-the-scenes Supreme Court drama over the Dobbs leak investigation and broader concerns about institutional checks and balances in government; and the often-overlooked impact of record El Niño weather patterns on global commodity prices—particularly agriculture—adding another layer of supply-side inflation pressure. The centerpiece is a thoughtful exploration of long-term optimism versus short-term anxiety, arguing that while near-term headwinds are real, historical evidence supports maintaining an optimistic outlook for wealth",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-18",
       "summary": "# Friday's Top Stories\n\nThis episode breaks down four major stories shaping the financial and political landscape: the Federal Reserve's decision to ease capital requirements for big banks—a move signaling Trump administration influence that could increase systemic risk; a damning New York Times investigation into medical billing arbitration firms that are systematically approving inflated healthcare costs (sometimes at 10-20x the actual service value), driving invisible inflation across American households; Commerce Secretary Lutnick's contentious Senate testimony that exposed internal administration rifts while potentially widening scrutiny into illegal chip exports to China; and billionaire investor Carl Icahn's stunning financial collapse—a cautionary tale about over-leveraging personal fortunes and betting against market",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-12-05",
       "summary": "# This Week in Markets & Policy\n\nThis episode dives into three major stories reshaping the investment and political landscape: Jensen Huang's contentious congressional testimony on Nvidia's chip exports and alleged Chinese intelligence contacts, which is triggering bipartisan consensus on tighter AI export controls and raising questions about his leadership; the broader geopolitical stakes of the U.S.-China AI race, where the rest of the world is essentially being forced to choose between American and Chinese tech ecosystems; and a thoughtful retrospective on Warren Buffett's legacy, exploring how his patient, fundamentals-driven investing approach generated returns that dwarf the S&P 500 over 60 years—offering a stark contrast to this",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-12-04",
-      "summary": "# This Week's Big Stories: Nvidia's Leadership Crisis, Trump's Chip Strategy, and Market Turbulence\n\nJensen Huang faces intense congressional scrutiny over allegations he was either unaware of or complicit in security breaches involving chip exports to China and alleged ties to Chinese intelligence—a testimony that's evolved from a compliance issue into a full-blown political scandal. Meanwhile, President Trump is visiting TSMC's Arizona facility to highlight domestic semiconductor manufacturing, even as the broader AI infrastructure trade continues to unwind amid market concerns about the sector's sustainability and Nvidia's pricing power. Tech stocks are tumbling on both company-specific worries and softer-than-expected labor market data, leaving investors questioning whether this",
       "keyTopics": []
     }
   ]
