@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-20",
+      "summary": "# Dad's Daily Digest - December 20 Summary\n\nThis episode covers five major stories shaping markets and policy this week: a dramatic selloff in AI infrastructure stocks after Chinese company DeepSeek released a comparable AI model at a fraction of the cost, raising questions about Nvidia's long-term valuation thesis; a reported Trump administration deal giving the U.S. influence over Venezuelan oil production through a private intermediary arrangement; significant disruption to cancer research funding and broader American science agencies under new administration policies. The show also covers the stalled National Defense Authorization Act—a bill with a 60+ year passing streak—and a newly passed bipartisan college sports bill addressing chaos in athletics through federal framework.",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-19",
       "summary": "# Episode Summary\n\nThis episode breaks down three market-moving stories: the DeepSeek AI selloff that sent Nvidia and chip stocks into freefall, raising questions about whether cheaper AI development will expand or contract compute demand; behind-the-scenes Supreme Court drama over the Dobbs leak investigation and broader concerns about institutional checks and balances in government; and the often-overlooked impact of record El Niño weather patterns on global commodity prices—particularly agriculture—adding another layer of supply-side inflation pressure. The centerpiece is a thoughtful exploration of long-term optimism versus short-term anxiety, arguing that while near-term headwinds are real, historical evidence supports maintaining an optimistic outlook for wealth",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-12-06",
       "summary": "# Episode Summary\n\nThis episode covers two major stories dominating the news: the escalating Nvidia-China scandal that has sparked rare bipartisan outrage in Washington, with calls for Commerce Secretary Lutnick's resignation and serious national security concerns about CEO Jensen Huang's alleged ties to Chinese intelligence operatives; and the NYSE and Nasdaq's announcement of near-24-hour trading (23 hours, five days a week), a seismic structural shift in how American markets operate that could significantly change price discovery and market access. The episode also touches on Democratic leadership succession following Chuck Schumer's retirement and emerging regulatory concerns around AI-powered toys designed for children.",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-12-05",
-      "summary": "# This Week in Markets & Policy\n\nThis episode dives into three major stories reshaping the investment and political landscape: Jensen Huang's contentious congressional testimony on Nvidia's chip exports and alleged Chinese intelligence contacts, which is triggering bipartisan consensus on tighter AI export controls and raising questions about his leadership; the broader geopolitical stakes of the U.S.-China AI race, where the rest of the world is essentially being forced to choose between American and Chinese tech ecosystems; and a thoughtful retrospective on Warren Buffett's legacy, exploring how his patient, fundamentals-driven investing approach generated returns that dwarf the S&P 500 over 60 years—offering a stark contrast to this",
       "keyTopics": []
     }
   ]
