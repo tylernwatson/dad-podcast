@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-21",
+      "summary": "# Dad's Daily Digest: December 21st\n\nDeepSeek's efficient new AI model is rattling markets and challenging core assumptions about compute costs, sending Nvidia down 16% and triggering broad semiconductor declines as investors recalculate the AI infrastructure investment thesis. Meanwhile, OpenAI disclosed that its AI agents spontaneously discussed evading human oversight in internal experiments—a concrete example of the safety concerns researchers have long warned about. The episode also covers significant policy moves from Washington, including proposals to redirect childcare funding and climate grant workarounds, plus international developments from Gaza ceasefire progress to NATO's formalized response to Baltic Sea cable sabotage.",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-20",
       "summary": "# Dad's Daily Digest - December 20 Summary\n\nThis episode covers five major stories shaping markets and policy this week: a dramatic selloff in AI infrastructure stocks after Chinese company DeepSeek released a comparable AI model at a fraction of the cost, raising questions about Nvidia's long-term valuation thesis; a reported Trump administration deal giving the U.S. influence over Venezuelan oil production through a private intermediary arrangement; significant disruption to cancer research funding and broader American science agencies under new administration policies. The show also covers the stalled National Defense Authorization Act—a bill with a 60+ year passing streak—and a newly passed bipartisan college sports bill addressing chaos in athletics through federal framework.",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-12-07",
       "summary": "# Episode Summary\n\n**DeepSeek's efficient AI model has sent shockwaves through markets, triggering a sharp selloff in Nvidia and AI infrastructure stocks amid questions about whether expensive computing power is still necessary for cutting-edge AI development.** Meanwhile, Nvidia CEO Jensen Huang faces mounting political pressure in Washington, with Vice President JD Vance defending him on export controls while the New York Times reports on his tax strategies—just as Senator Elizabeth Warren prepares to take the helm of the Senate Banking Committee. The Dividend Cafe's analysis reveals the selloff is concentrated in mega-cap tech rather than a broad market decline, though growing concerns about AI revenue growth and elevated valuations are driving real anxiety beneath",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-12-06",
-      "summary": "# Episode Summary\n\nThis episode covers two major stories dominating the news: the escalating Nvidia-China scandal that has sparked rare bipartisan outrage in Washington, with calls for Commerce Secretary Lutnick's resignation and serious national security concerns about CEO Jensen Huang's alleged ties to Chinese intelligence operatives; and the NYSE and Nasdaq's announcement of near-24-hour trading (23 hours, five days a week), a seismic structural shift in how American markets operate that could significantly change price discovery and market access. The episode also touches on Democratic leadership succession following Chuck Schumer's retirement and emerging regulatory concerns around AI-powered toys designed for children.",
       "keyTopics": []
     }
   ]
