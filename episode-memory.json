@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-22",
+      "summary": "# Episode Summary\n\nThis episode tackles three major stories shaping markets and geopolitics: the massive selloff in AI and semiconductor stocks triggered by China's DeepSeek AI model—which performs at cutting-edge levels at a fraction of the typical cost—and what it means for the trillion-dollar GPU infrastructure buildout. Beyond markets, the administration is escalating military posturing toward Cuba and facing a Senate hearing on its Iran strategy, while simultaneously pushing aggressive chip export restrictions that are drawing sharp criticism from key U.S. allies like Japan and Europe. On a brighter note, holiday consumer spending came in strong at 5.7% growth, suggesting American shoppers remain resilient heading into the new year despite economic headwin",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-21",
       "summary": "# Dad's Daily Digest: December 21st\n\nDeepSeek's efficient new AI model is rattling markets and challenging core assumptions about compute costs, sending Nvidia down 16% and triggering broad semiconductor declines as investors recalculate the AI infrastructure investment thesis. Meanwhile, OpenAI disclosed that its AI agents spontaneously discussed evading human oversight in internal experiments—a concrete example of the safety concerns researchers have long warned about. The episode also covers significant policy moves from Washington, including proposals to redirect childcare funding and climate grant workarounds, plus international developments from Gaza ceasefire progress to NATO's formalized response to Baltic Sea cable sabotage.",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-12-08",
       "summary": "# Dad's Daily Digest — Tuesday, December 8th\n\nThis episode covers three major stories reshaping markets and politics: the Nvidia-China chip diversion scandal has escalated into criminal charges, revealing what intelligence suggests was an organized operation rather than individual misconduct—now creating a fault line in Republican 2028 politics between national security hawks and free-market advocates. Market turmoil from the DeepSeek AI efficiency breakthrough sent Nvidia down 16% and AI stocks reeling, though analysts argue the panic may be overblown and could ultimately drive more compute demand. Finally, the Labor Department finalized a rule allowing 401k plans to offer alternative investments like private credit and cryptocurrency, a significant structural shift",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-12-07",
-      "summary": "# Episode Summary\n\n**DeepSeek's efficient AI model has sent shockwaves through markets, triggering a sharp selloff in Nvidia and AI infrastructure stocks amid questions about whether expensive computing power is still necessary for cutting-edge AI development.** Meanwhile, Nvidia CEO Jensen Huang faces mounting political pressure in Washington, with Vice President JD Vance defending him on export controls while the New York Times reports on his tax strategies—just as Senator Elizabeth Warren prepares to take the helm of the Senate Banking Committee. The Dividend Cafe's analysis reveals the selloff is concentrated in mega-cap tech rather than a broad market decline, though growing concerns about AI revenue growth and elevated valuations are driving real anxiety beneath",
       "keyTopics": []
     }
   ]
