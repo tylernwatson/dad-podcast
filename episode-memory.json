@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-24",
+      "summary": "# Episode Summary\n\nThis episode breaks down the escalating Nvidia chip smuggling scandal, which has now crossed into criminal territory with new charges against Super Micro—a major Nvidia manufacturing partner—and Singapore's prosecution of data center company Megaspeed for illegally funneling roughly $2.5 billion in restricted chips to China. Beyond the legal implications for Nvidia, the story reveals deeper geopolitical and business tensions within the AI hardware ecosystem, including complex dynamics between key executives like Jensen Huang and Elon Musk. The show also covers commodity market fallout from Trump's tariff threats against Colombia (sending arabica coffee prices to record highs), the humanitarian crisis unfolding in Goma",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-23",
       "summary": "# Wednesday Morning Briefing: Inflation, Political Transitions, and Year-End Policy Pushes\n\nThis episode covers three major stories shaping the economy and political landscape. The November PCE inflation report came in at 3.8 percent—nearly double the Fed's 2 percent target—effectively shutting down hopes for interest rate cuts in the near term, while consumers face a squeeze from elevated prices and sticky services inflation. Meanwhile, Republicans are racing to confirm Trump nominees before Democrats take control of the Senate on January 3rd, while the Farm Bill is being signed today after a compromise delayed rather than eliminated controversial SNAP funding cuts. The briefing also touches on the effectiveness of U.S. sanctions on Iran",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-12-10",
       "summary": "# Today's Episode Summary\n\nA major political shift in Israel reshapes the Middle East landscape as Gadi Eisenkot ousts Benjamin Netanyahu to lead a new coalition government, potentially opening diplomatic opportunities with the U.S. and regional partners. Meanwhile, markets tumble nearly 3% as inflation fears and signs of AI slowdown converge, with Nvidia bearing the brunt as its stock erases all gains since CEO Jensen Huang's return. On the fiscal front, a government shutdown threat appears to be fading after Senate leaders scheduled a Friday vote on a spending bill extending funding through March, though significant legislation on defense and farm policy remains unresolved.",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-12-09",
-      "summary": "# Episode Summary\n\nThis episode covers four major stories reshaping markets and policy: the Federal Reserve's rate hike, which pressures bonds and growth stocks amid a volatile market backdrop; Congress's passage of a bill banning Chinese-made cars, reflecting accelerating U.S.-China economic decoupling across tech, chips, and AI; an unexplained visit by FBI Director Kash Patel to Russia, raising questions about diplomatic intentions; and significant market volatility in tech stocks, particularly following slower-than-expected growth at OpenAI and the emergence of more efficient AI models like DeepSeek. The episode also examines how concentrated losses in mega-cap tech names mask relative stability in broader market indices.",
       "keyTopics": []
     }
   ]
