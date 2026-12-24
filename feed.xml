@@ -16,6 +16,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Dad&apos;s Daily Digest — 2026-12-24</title>
+      <description># Episode Summary
+
+This episode breaks down the escalating Nvidia chip smuggling scandal, which has now crossed into criminal territory with new charges against Super Micro—a major Nvidia manufacturing partner—and Singapore&apos;s prosecution of data center company Megaspeed for illegally funneling roughly $2.5 billion in restricted chips to China. Beyond the legal implications for Nvidia, the story reveals deeper geopolitical and business tensions within the AI hardware ecosystem, including complex dynamics between key executives like Jensen Huang and Elon Musk. The show also covers commodity market fallout from Trump&apos;s tariff threats against Colombia (sending arabica coffee prices to record highs), the humanitarian crisis unfolding in Goma</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://tylernwatson.github.io/dad-podcast/episodes/Dads-Digest-2026-12-24.mp3" length="3896256" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://tylernwatson.github.io/dad-podcast/episodes/Dads-Digest-2026-12-24.mp3</guid>
+      <itunes:duration>244</itunes:duration>
+    </item>
+    <item>
       <title>Dad&apos;s Daily Digest — 2026-12-23</title>
       <description># Wednesday Morning Briefing: Inflation, Political Transitions, and Year-End Policy Pushes
 
