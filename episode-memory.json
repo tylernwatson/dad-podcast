@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-29",
+      "summary": "# Dad's Daily Digest: Year-End 2026 Recap\n\nThis episode tackles four major stories shaping markets and geopolitics as 2026 closes: the Trump administration's military strike on Cuba and its ripple effects through global shipping lanes and Taiwan relations, explosive new allegations linking Nvidia CEO Jensen Huang personally to a $2.5 billion chip smuggling operation to China, and a chip export control bill quietly becoming law without presidential signature. The hosts also break down what Wall Street strategists are genuinely uncertain about heading into 2027—from AI-driven growth scenarios to sticky inflation risks—while highlighting energy prices and bond yields as critical indicators for January momentum.",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-28",
       "summary": "# Episode Summary\n\nAs markets reel from DeepSeek's demonstration that frontier-level AI can be built far more cheaply than previously assumed, Nvidia and other semiconductor stocks face historic selloffs that challenge the trillion-dollar infrastructure investment thesis of the past two years. Meanwhile, the Trump administration's military strike on Cuba without congressional authorization and the president's repeated claims that Taiwan is part of China signal major shifts in foreign policy that could reshape both war powers precedent and decades of strategic stability in Asia.",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-12-16",
       "summary": "# Episode Summary\n\nThis episode tackles three major market and policy stories reshaping 2025: the DeepSeek-driven AI selloff and its deeper roots in yield curve stress, with the banking sector facing a profitability squeeze as the spread between short and long-term Treasury rates compresses; major Supreme Court cases on presidential immunity and gun regulations that will have far-reaching constitutional implications; and China's economic troubles, from property developer Vanke's massive losses to Xi Jinping's free-trade messaging masking domestic distress. The episode also covers the FTC's billion-dollar Google settlement and what it signals about AI regulation through enforcement rather than legislation.",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-12-15",
-      "summary": "# Podcast Summary\n\nThis episode dives into the AI market's structural repricing following DeepSeek's efficiency gains, with Nvidia down 16% and the entire infrastructure thesis facing fundamental questions about demand assumptions. Beyond the tech selloff, the show covers the G20 summit underway in Miami amid Trump's diplomatic theatrics, NATO's escalating undersea cable sabotage concerns in the Baltic, and a billion-dollar donation from MacKenzie Scott to Feeding America. Key takeaways include separating genuine business model risks from CEO scandal noise in the AI sector, monitoring trade signals emerging from the G20, and watching whether market stabilization occurs before year-end.",
       "keyTopics": []
     }
   ]
