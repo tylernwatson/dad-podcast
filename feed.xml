@@ -16,6 +16,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Dad&apos;s Daily Digest — 2026-12-30</title>
+      <description># Episode Summary
+
+As 2026 winds down, this episode tackles three major stories reshaping markets and geopolitics in the new year: the Federal Reserve&apos;s hawkish shift with officials considering rate hikes rather than cuts to combat stalled inflation progress, a high-stakes AI intellectual property dispute where SpaceX engineers allegedly misused Anthropic&apos;s models to train Grok, and escalating international tensions from Cuba&apos;s uncertain political future to NATO&apos;s first coordinated response to Russian underwater cable sabotage. With sticky inflation, reshaped AI industry norms, and infrastructure vulnerabilities all in play, the episode charts the complex terrain investors and policymakers will navigate heading into 2027.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://tylernwatson.github.io/dad-podcast/episodes/Dads-Digest-2026-12-30.mp3" length="4136064" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://tylernwatson.github.io/dad-podcast/episodes/Dads-Digest-2026-12-30.mp3</guid>
+      <itunes:duration>259</itunes:duration>
+    </item>
+    <item>
       <title>Dad&apos;s Daily Digest — 2026-12-29</title>
       <description># Dad&apos;s Daily Digest: Year-End 2026 Recap
 
