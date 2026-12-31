@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-31",
+      "summary": "# Episode Summary\n\nAs 2026 closes, geopolitical tensions and policy shifts are reshaping market dynamics in real time. Major stories include escalating Iran tensions following the death of Ayatollah Khamenei, a historic Trump administration ban on Chinese cars through 2042, and rising oil prices signaling market anxiety—all against a backdrop of an S&P 500 that clawed back to positive territory despite early-year consensus predictions falling apart. The episode also explores whether AI has crossed into genuine creativity rather than data remixing, and features a rare guest column in the Dividend Cafe on the difference between stock analysis and business-owner thinking.",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-30",
       "summary": "# Episode Summary\n\nAs 2026 winds down, this episode tackles three major stories reshaping markets and geopolitics in the new year: the Federal Reserve's hawkish shift with officials considering rate hikes rather than cuts to combat stalled inflation progress, a high-stakes AI intellectual property dispute where SpaceX engineers allegedly misused Anthropic's models to train Grok, and escalating international tensions from Cuba's uncertain political future to NATO's first coordinated response to Russian underwater cable sabotage. With sticky inflation, reshaped AI industry norms, and infrastructure vulnerabilities all in play, the episode charts the complex terrain investors and policymakers will navigate heading into 2027.",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-12-18",
       "summary": "# Friday's Top Stories\n\nThis episode breaks down four major stories shaping the financial and political landscape: the Federal Reserve's decision to ease capital requirements for big banks—a move signaling Trump administration influence that could increase systemic risk; a damning New York Times investigation into medical billing arbitration firms that are systematically approving inflated healthcare costs (sometimes at 10-20x the actual service value), driving invisible inflation across American households; Commerce Secretary Lutnick's contentious Senate testimony that exposed internal administration rifts while potentially widening scrutiny into illegal chip exports to China; and billionaire investor Carl Icahn's stunning financial collapse—a cautionary tale about over-leveraging personal fortunes and betting against market",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-12-17",
-      "summary": "# Episode Summary\n\nThis episode breaks down four major stories reshaping U.S. policy and markets: Commerce Secretary Lutnick testified before Congress about criminal indictments coming in the Nvidia chip export scandal while publicly blaming Treasury Secretary Bessent, signaling dysfunction in the administration's China strategy; Congress passed a historic 16-year ban on Chinese-made cars headed to Trump's desk as part of broader economic decoupling; the Census Bureau reported net immigration to the U.S. is now in decline for the first time since the Great Depression, with major downstream effects on labor supply and inflation; and the European Central Bank raised rates again while the U.K. considers radical constitutional reforms and biotech firms announced promising",
       "keyTopics": []
     }
   ]
