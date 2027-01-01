@@ -16,6 +16,16 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Dad&apos;s Daily Digest — 2027-01-01</title>
+      <description># Episode Summary
+
+DeepSeek&apos;s breakthrough in cost-effective AI has sparked a historic selloff in semiconductor stocks, challenging Wall Street&apos;s trillion-dollar infrastructure thesis—though analysts debate whether cheaper AI expands rather than kills chip demand. The episode also examines Republican divisions in Congress despite their majority control, escalating tensions in the Democratic Republic of Congo threatening critical mineral supplies, and the implications of new chip export controls on U.S.-China competition and AI development.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <enclosure url="https://tylernwatson.github.io/dad-podcast/episodes/Dads-Digest-2027-01-01.mp3" length="4546368" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://tylernwatson.github.io/dad-podcast/episodes/Dads-Digest-2027-01-01.mp3</guid>
+      <itunes:duration>284</itunes:duration>
+    </item>
+    <item>
       <title>Dad&apos;s Daily Digest — 2026-12-31</title>
       <description># Episode Summary
 
