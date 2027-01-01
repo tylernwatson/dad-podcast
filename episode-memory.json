@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2027-01-01",
+      "summary": "# Episode Summary\n\nDeepSeek's breakthrough in cost-effective AI has sparked a historic selloff in semiconductor stocks, challenging Wall Street's trillion-dollar infrastructure thesis—though analysts debate whether cheaper AI expands rather than kills chip demand. The episode also examines Republican divisions in Congress despite their majority control, escalating tensions in the Democratic Republic of Congo threatening critical mineral supplies, and the implications of new chip export controls on U.S.-China competition and AI development.",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-31",
       "summary": "# Episode Summary\n\nAs 2026 closes, geopolitical tensions and policy shifts are reshaping market dynamics in real time. Major stories include escalating Iran tensions following the death of Ayatollah Khamenei, a historic Trump administration ban on Chinese cars through 2042, and rising oil prices signaling market anxiety—all against a backdrop of an S&P 500 that clawed back to positive territory despite early-year consensus predictions falling apart. The episode also explores whether AI has crossed into genuine creativity rather than data remixing, and features a rare guest column in the Dividend Cafe on the difference between stock analysis and business-owner thinking.",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-12-19",
       "summary": "# Episode Summary\n\nThis episode breaks down three market-moving stories: the DeepSeek AI selloff that sent Nvidia and chip stocks into freefall, raising questions about whether cheaper AI development will expand or contract compute demand; behind-the-scenes Supreme Court drama over the Dobbs leak investigation and broader concerns about institutional checks and balances in government; and the often-overlooked impact of record El Niño weather patterns on global commodity prices—particularly agriculture—adding another layer of supply-side inflation pressure. The centerpiece is a thoughtful exploration of long-term optimism versus short-term anxiety, arguing that while near-term headwinds are real, historical evidence supports maintaining an optimistic outlook for wealth",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-12-18",
-      "summary": "# Friday's Top Stories\n\nThis episode breaks down four major stories shaping the financial and political landscape: the Federal Reserve's decision to ease capital requirements for big banks—a move signaling Trump administration influence that could increase systemic risk; a damning New York Times investigation into medical billing arbitration firms that are systematically approving inflated healthcare costs (sometimes at 10-20x the actual service value), driving invisible inflation across American households; Commerce Secretary Lutnick's contentious Senate testimony that exposed internal administration rifts while potentially widening scrutiny into illegal chip exports to China; and billionaire investor Carl Icahn's stunning financial collapse—a cautionary tale about over-leveraging personal fortunes and betting against market",
       "keyTopics": []
     }
   ]
